@@ -4,6 +4,8 @@
 2. Episode list with summaries of the episodes
 3. Episode page with a transcript
 4. Impressum
+5. Contact form in home page or contact page
+6. Artwork for the page's image
 
 ### 1. Home Page
 - Intro
